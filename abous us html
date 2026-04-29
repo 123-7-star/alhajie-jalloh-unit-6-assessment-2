@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Hot Beans</title>
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Staff</a></li>
+                <li><a href="#">Job Description</a></li>
+                <li><a href="#">Application Form</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Background -->
+    <div class="background">
+
+        <!-- About Section -->
+        <section class="glass">
+            <h1>About Hot Beans</h1>
+            <p>
+                Hot Beans was founded with the aim of revolutionising recruitment in the IT industry.
+                Our mission is to connect talented individuals with leading companies in the tech sector,
+                ensuring the perfect match between employers and candidates.
+            </p>
+
+            <p>
+                Starting from humble beginnings, Hot Beans has grown into a trusted recruitment platform.
+                We pride ourselves on delivering personalised services and innovative solutions to meet
+                the needs of both clients and job seekers.
+            </p>
+        </section>
+
+        <!-- Purpose Section -->
+        <section class="glass">
+            <h2>Our Purpose</h2>
+            <ul>
+                <li>Help individuals transition into the IT industry</li>
+                <li>Support businesses in finding talented professionals</li>
+                <li>Provide personalised guidance throughout recruitment</li>
+                <li>Promote diversity and inclusion</li>
+                <li>Build long-term relationships with clients and candidates</li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+header {
+    background: black;
+    padding: 15px 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 40px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ff9800;
+}
+
+/* Background Image */
+.background {
+    background: url("https://images.unsplash.com/photo-1509042239860-f550ce710b93") no-repeat center center/cover;
+    min-height: 100vh;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Glass Effect Box */
+.glass {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 800px;
+    width: 90%;
+}
+
+/* Text Styling */
+.glass h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.glass h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.glass p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.glass ul {
+    padding-left: 20px;
+}
+
+.glass li {
+    margin-bottom: 10px;
+}

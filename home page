@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot Beans</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>HOT BEANS</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Staff</a></li>
+                <li><a href="#">Events</a></li>
+                <li><a href="#">Descriptions</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Welcome to Hot Beans</h2>
+            <p>Experience Excellence in Hospitality</p>
+        </section>
+
+        <section class="content">
+            <div class="card">
+                <h3>Staff</h3>
+                <p>Meet our dedicated team of hospitality professionals committed to your comfort and satisfaction.</p>
+            </div>
+
+            <div class="card">
+                <h3>Events</h3>
+                <p>Discover our upcoming events and special occasions designed to create memorable experiences.</p>
+            </div>
+
+            <div class="card">
+                <h3>Descriptions</h3>
+                <p>Learn more about our services, facilities, and what makes Hot Beans unique.</p>
+            </div>
+
+            <div class="card">
+                <h3>About Us</h3>
+                <p>Discover our story, mission, and values that drive our commitment to excellence.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hot Beans. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #222;
+    color: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff9800;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #ff9800;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Content Cards */
+.content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #ff9800;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+}
